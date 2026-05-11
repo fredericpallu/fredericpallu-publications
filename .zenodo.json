@@ -1,0 +1,36 @@
+{
+  "title": "Modules pédagogiques « Transformation écologique et sociétale » — IMT Atlantique Nantes (2023-2025)",
+  "upload_type": "lesson",
+  "description": "Supports pédagogiques conçus et animés par Frédéric Pallu dans le cadre du programme Transformation écologique et sociétale (TES) d'IMT Atlantique, campus de Nantes. Cinq modules d'1h30 (ODD, Fresque du Climat, Biodiversité/IPBES, Limites planétaires, Impacts projets professionnels) et huit compléments d'animation (fresques, sortie terrain, formations d'animateurs), pour 200 étudiants de première année, années universitaires 2023-2024 et 2024-2025. Évaluation par questionnaire : 111 réponses collectées.",
+  "creators": [
+    {
+      "name": "Pallu, Frédéric",
+      "affiliation": "IMT Atlantique"
+    }
+  ],
+  "keywords": [
+    "transformation écologique et sociétale",
+    "TES",
+    "enseignement supérieur",
+    "IMT Atlantique",
+    "biodiversité",
+    "limites planétaires",
+    "ODD",
+    "Fresque du Climat",
+    "IPBES",
+    "GIEC",
+    "ingénieurs",
+    "pédagogie",
+    "transition écologique"
+  ],
+  "license": "cc-by-nc-4.0",
+  "language": "fra",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://fredericpallu.com/projets/imt_atlantique/formation_TES.html",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
