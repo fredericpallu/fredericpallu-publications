@@ -10,7 +10,7 @@ Chaque dossier correspond à un dépôt archivé sur [Zenodo](https://zenodo.org
 
 | Dossier | Description | DOI |
 |---------|-------------|-----|
-| [formation-TES-IMT-Atlantique](./formation-TES-IMT-Atlantique/) | Modules pédagogiques « Transformation écologique et sociétale » — IMT Atlantique Nantes, 2023-2025 | *en attente* |
+| [formation-TES-IMT-Atlantique](./formation-TES-IMT-Atlantique/) | Modules pédagogiques « Transformation écologique et sociétale » — IMT Atlantique Nantes, 2023-2025 | [10.5281/zenodo.20126740](https://doi.org/10.5281/zenodo.20126740) |
 
 ---
 
